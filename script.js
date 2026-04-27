@@ -24,7 +24,7 @@ const coloresPorTipo = {
   fairy: "#fb7185"
 };
 
-// Devuelve un entero aleatorio entre 1 y max (incluidos).
+// Devuelve un entero aleatorio entre 1 y max .
 function idAleatorio(max) {
   return Math.floor(Math.random() * max) + 1;
 }
