@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokemon Random | PokeAPI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <p class="kicker">PokeAPI Demo</p>
+      <h1>Tu Pokemon Aleatorio</h1>
+      <p class="subtitle">Pulsa el boton y descubre que criatura te toca hoy.</p>
+      <button id="randomBtn" class="cta" type="button">Dame otro Pokemon</button>
+    </section>
+
+    <section id="card" class="card loading" aria-live="polite" aria-busy="true">
+      <p class="loading-text">Invocando Pokemon...</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
